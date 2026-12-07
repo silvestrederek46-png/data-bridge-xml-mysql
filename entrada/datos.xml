@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lista_envios>
+    <envio>
+        <codigo>P001</codigo>
+        <origen>Barcelona</origen>
+        <destino>Madrid</destino>
+    </envio>
+    <envio>
+        <codigo>P002</codigo>
+        <origen>Valencia</origen>
+        <destino>Zaragoza</destino>
+    </envio>
+    <envio>
+        <codigo>P003</codigo>
+        <origen>Bilbao</origen>
+        <destino>Sevilla</destino>
+    </envio>
+</lista_envios>
